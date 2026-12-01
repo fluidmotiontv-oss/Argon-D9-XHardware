@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ad9-node-01",
+    "sku": "AD9-CN-5001",
+    "collectionId": "4f061c81-0f25-45fe-b4dd-b7582e057462",
+    "name": "Argon Dragon 9 Edge Compute Cube",
+    "category": "Compute Nodes",
+    "price": 1840,
+    "stock": 14,
+    "tag": "Flagship Run",
+    "summary": "Fanless anodized aluminum inference cube engineered to run local Python 3 and Node.js microservices at sub-15ms internal bus latency.",
+    "image": "/src/assets/images/product_dragon_node_1796158297000.jpg",
+    "specs": {
+      "Chassis": "CNC 6061-T6 Anodized Slate",
+      "Memory": "64 GB LPDDR5x Unified ECC",
+      "Target Ports": "Node :5000 · Python :5001",
+      "Thermal": "Passive 65W Fin Array"
+    }
+  },
+  {
+    "id": "ad9-touch-02",
+    "sku": "AD9-TD-3000",
+    "collectionId": "4f061c81-0f25-45fe-b4dd-b7582e057462",
+    "name": "Sovereign Tactile Touch Terminal",
+    "category": "Touch Interfaces",
+    "price": 1290,
+    "stock": 9,
+    "tag": "In Stock",
+    "summary": "Low-glare industrial glass touch console with rotary encoder detent and native PWA worker synchronization for counter and lab benches.",
+    "image": "/src/assets/images/product_touch_deck_1796158297861.jpg",
+    "specs": {
+      "Display": "11.5-inch Anti-Glare IPS Touch",
+      "Sampling": "240 Hz Capacitive Polling",
+      "Sync Engine": "Workbox + IndexedDB Queue",
+      "Mount": "Articulated Billet Stand"
+    }
+  },
+  {
+    "id": "ad9-key-03",
+    "sku": "AD9-HK-0090",
+    "collectionId": "4f061c81-0f25-45fe-b4dd-b7582e057462",
+    "name": "Titanium Root Attestation Key",
+    "category": "Security Modules",
+    "price": 240,
+    "stock": 38,
+    "tag": "In Stock",
+    "summary": "Grade-5 milled titanium cryptographic hardware token for signing _repo/ collection manifests and verifying zero-trust tunnel handshakes.",
+    "image": "/src/assets/images/product_sovereign_key_1796158297687.jpg",
+    "specs": {
+      "Enclosure": "Grade-5 Brushed Titanium",
+      "Curves": "Ed25519 · FIDO2 · WebAuthn",
+      "Ingress": "IP68 Sealed Chamber",
+      "Interface": "USB-C + NFC Tap"
+    }
+  },
+  {
+    "id": "ad9-rack-04",
+    "sku": "AD9-RC-1080",
+    "collectionId": "4f061c81-0f25-45fe-b4dd-b7582e057462",
+    "name": "Modular Micro-Rack 2U Chassis",
+    "category": "Enclosures",
+    "price": 2450,
+    "stock": 5,
+    "tag": "Limited Run",
+    "summary": "Dual-sled brushed aluminum rack enclosure with solid copper vapor-chamber heatpipes for colocated Nginx, Node.js, and Python compute blades.",
+    "image": "/src/assets/images/product_rack_chassis_1796158298564.jpg",
+    "specs": {
+      "Bays": "2x Hot-Swap Compute Sleds",
+      "Thermal Core": "Quad Sintered Copper Heatpipes",
+      "Backplane": "Dual 10GbE SFP+ & USB4",
+      "Dimensions": "240 × 215 × 178 mm"
+    }
+  },
+  {
+    "id": "ad9-gw-05",
+    "sku": "AD9-GW-2024",
+    "collectionId": "4f061c81-0f25-45fe-b4dd-b7582e057462",
+    "name": "Tunnel Edge Gateway Appliance",
+    "category": "Networking",
+    "price": 780,
+    "stock": 17,
+    "tag": "In Stock",
+    "summary": "Dedicated QUIC and Cloudflare Tunnel edge router pre-calibrated for port 80 ingress termination and zero-exposure local storefront routing.",
+    "image": "/src/assets/images/product_edge_router_1796158299437.jpg",
+    "specs": {
+      "Tunnel Port": "20241 Metrics / QUIC Ingress",
+      "Throughput": "4.8 Gbps Wire-Speed Encrypted",
+      "Failover": "Dual SMA Cellular + GbE WAN",
+      "Power": "12W USB-C PD / PoE+"
+    }
+  },
+  {
+    "id": "ad9-ws-06",
+    "sku": "AD9-WS-9000",
+    "collectionId": "4f061c81-0f25-45fe-b4dd-b7582e057462",
+    "name": "Argon 9 Studio Workstation",
+    "category": "Compute Nodes",
+    "price": 3690,
+    "stock": 4,
+    "tag": "Limited Run",
+    "summary": "Complete sovereign desk architecture uniting multi-core local inference, high-speed NVMe _repo/ mirror storage, and silent studio acoustics.",
+    "image": "/src/assets/images/hero_argon_workstation_1796158297162.jpg",
+    "specs": {
+      "Storage": "8 TB Mirrored PCIe Gen5 NVMe",
+      "Acoustics": "< 18 dBA Idle Studio Floor",
+      "Stack": "Full Node + Python + Nginx Ready",
+      "Power": "280W Internal GaN Supply"
+    }
+  }
+]

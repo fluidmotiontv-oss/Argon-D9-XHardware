@@ -1,0 +1,49 @@
+{
+  "project": "Argon Dragon 9 / Sovereign Storefront PWA",
+  "activeCollectionId": "4f061c81-0f25-45fe-b4dd-b7582e057462",
+  "schemaVersion": "2026.12.1",
+  "syncTargetLatencyMs": 45,
+  "stackPorts": [
+    {
+      "id": "nginx",
+      "service": "Nginx Edge Reverse Proxy",
+      "port": 80,
+      "protocol": "HTTP/HTTPS",
+      "role": "Ingress routing & static asset TLS termination",
+      "required": true
+    },
+    {
+      "id": "node",
+      "service": "Node.js Storefront & Sync API",
+      "port": 5000,
+      "protocol": "HTTP/WS",
+      "role": "Catalog state, PWA worker sync & order ledger",
+      "required": true
+    },
+    {
+      "id": "python",
+      "service": "Python 3 Inference & Telemetry Service",
+      "port": 5001,
+      "protocol": "HTTP/gRPC",
+      "role": "Cryptographic attestation & inventory forecasting",
+      "required": true
+    },
+    {
+      "id": "cloudflared",
+      "service": "Cloudflare Tunnel Metrics & Ingress",
+      "port": 20241,
+      "protocol": "QUIC/HTTP",
+      "role": "Zero-trust sovereign edge tunnel daemon",
+      "required": true
+    }
+  ],
+  "collections": [
+    {
+      "id": "4f061c81-0f25-45fe-b4dd-b7582e057462",
+      "slug": "argon-dragon-9-core",
+      "name": "Argon Dragon 9 Sovereign Collection",
+      "description": "Precision anodized edge compute units, hardware security modules, and tactile operator terminals engineered for sovereign local-first deployments.",
+      "updatedAt": "2026-12-01T12:50:00Z"
+    }
+  ]
+}

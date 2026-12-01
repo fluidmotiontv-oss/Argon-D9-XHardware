@@ -1,0 +1,6 @@
+{
+  "name": "Argon Dragon 9 — Sovereign Storefront PWA",
+  "description": "Sovereign hardware storefront and low-latency PWA architecture console with offline order queuing and drift diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
